@@ -6,24 +6,24 @@ class Mergers < Formula
   desc "CLI/TUI tool for Azure DevOps pull request merging via cherry-picking"
   homepage "https://github.com/egeapak/mergers"
   # Linux x86_64 is the default; macOS overrides it below.
-  url "https://github.com/egeapak/mergers/releases/download/v1.2.0/mergers-x86_64-unknown-linux-gnu.tar.gz",
+  url "https://github.com/egeapak/mergers/releases/download/v1.3.0/mergers-x86_64-unknown-linux-gnu.tar.gz",
       using: GitHubPrivateDownload
-  sha256 "8baea54ac075dcd6c1ad0476c9de868812547846a4e7804bcae9e51cea3d2db1"
+  sha256 "f6a8e7414119aa890e39f3215ea256c62442bd094caf55c472e4adb5da5d617e"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/egeapak/mergers/releases/download/v1.2.0/mergers-aarch64-apple-darwin.tar.gz",
+      url "https://github.com/egeapak/mergers/releases/download/v1.3.0/mergers-aarch64-apple-darwin.tar.gz",
           using: GitHubPrivateDownload
-      sha256 "2dd391af21b0343951a33f86afe46473963664dddd9c33ee9ff567dd9dbb0f2c"
+      sha256 "dce13b653cd4e2d8eb162125ba73c560eac022d38a1b0c6f7d222ebc218bb7fc"
     end
 
     on_intel do
-      url "https://github.com/egeapak/mergers/releases/download/v1.2.0/mergers-x86_64-apple-darwin.tar.gz",
+      url "https://github.com/egeapak/mergers/releases/download/v1.3.0/mergers-x86_64-apple-darwin.tar.gz",
           using: GitHubPrivateDownload
-      sha256 "3c98054eec7a580ac43dde936ed3f9aeb2d4ffbfce5374e10bf2628cff3579fd"
+      sha256 "8d8dd0d7f5ac503f47213a43389f4ca71ba3a44cd0b7d5c1c198acabb7f3d60d"
     end
   end
 
