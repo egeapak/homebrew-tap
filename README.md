@@ -13,7 +13,7 @@ brew tap egeapak/tap
 | Name | Type | Description | Version |
 |------|------|-------------|---------|
 | [mergers](https://github.com/egeapak/mergers) | Formula | CLI/TUI tool for streamlining Azure DevOps PR merging via cherry-picking | 1.2.0 |
-| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.9.0 |
+| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.11.0 |
 | [clove](https://github.com/egeapak/clove) | Formula | Fast, git-native, dependency-aware work-item tracker | 0.2.0 |
 | [clove-sync-github](https://github.com/egeapak/clove) | Formula | Two-way GitHub Issues sync for clove | 0.2.0 |
 | [clove-import-tk](https://github.com/egeapak/clove) | Formula | Import tk tickets into clove | 0.2.0 |
@@ -33,10 +33,9 @@ brew install mergers
 brew install engramdb
 ```
 
-EngramDB loads ONNX Runtime at startup rather than bundling it, so the formula
-depends on Homebrew's `onnxruntime` and pulls it in automatically. Without a
-runtime EngramDB still starts, but semantic search falls back to keyword
-matching — `engramdb doctor` reports which runtime was resolved.
+EngramDB runs its models on its own engine and needs no ONNX Runtime. Coming
+from 0.9, `brew autoremove` removes `onnxruntime` if nothing else uses it. The
+models are downloaded on first use; `engramdb doctor` checks that they load.
 
 ### clove
 
