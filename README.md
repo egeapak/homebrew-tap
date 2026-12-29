@@ -13,7 +13,8 @@ brew tap egeapak/tap
 | Name | Type | Description | Version |
 |------|------|-------------|---------|
 | [mergers](https://github.com/egeapak/mergers) | Formula | CLI/TUI tool for streamlining Azure DevOps PR merging via cherry-picking | 1.2.0 |
-| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.11.0 |
+| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.12.0 |
+| [engramdb@0.11](https://github.com/egeapak/engramdb) | Formula | EngramDB 0.11, to upgrade from 0.10 or older | 0.11.0 |
 | [clove](https://github.com/egeapak/clove) | Formula | Fast, git-native, dependency-aware work-item tracker | 0.2.0 |
 | [clove-sync-github](https://github.com/egeapak/clove) | Formula | Two-way GitHub Issues sync for clove | 0.2.0 |
 | [clove-import-tk](https://github.com/egeapak/clove) | Formula | Import tk tickets into clove | 0.2.0 |
@@ -36,6 +37,16 @@ brew install engramdb
 EngramDB runs its models on its own engine and needs no ONNX Runtime. Coming
 from 0.9, `brew autoremove` removes `onnxruntime` if nothing else uses it. The
 models are downloaded on first use; `engramdb doctor` checks that they load.
+
+**Coming from 0.10 or older?** 0.12 cannot read the old index. Open every project
+once with 0.11 first, or its usage counts, stats and curated conversation
+summaries are not carried over:
+
+```bash
+brew install egeapak/tap/engramdb@0.11
+cd <project> && $(brew --prefix engramdb@0.11)/bin/engramdb doctor
+$(brew --prefix engramdb@0.11)/bin/engramdb doctor --global
+```
 
 ### clove
 
