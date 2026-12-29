@@ -5,7 +5,9 @@ class EngramdbAT011 < Formula
   homepage "https://github.com/egeapak/engramdb"
   license "MIT"
 
-  keg_only :versioned_formula
+  # Not `:versioned_formula`: Homebrew links such a formula when no other version
+  # is installed, and `engramdb` then cannot link its own binary.
+  keg_only "it is only needed to upgrade from EngramDB 0.10 or older"
 
   on_macos do
     on_arm do
