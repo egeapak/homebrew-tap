@@ -5,6 +5,8 @@ class EngramTrain < Formula
   homepage "https://github.com/egeapak/engramdb"
   license "MIT"
 
+  depends_on "engramdb"
+
   on_macos do
     on_arm do
       url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-aarch64-apple-darwin.tar.gz"
@@ -26,8 +28,6 @@ class EngramTrain < Formula
       sha256 "a252770712fd095f3b744d07df3bb825c4860993fec63a61ecb5824460711f4c"
     end
   end
-
-  depends_on "engramdb"
 
   def install
     bin.install "engram-train"
