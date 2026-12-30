@@ -13,7 +13,7 @@ brew tap egeapak/tap
 | Name | Type | Description | Version |
 |------|------|-------------|---------|
 | [mergers](https://github.com/egeapak/mergers) | Formula | CLI/TUI tool for streamlining Azure DevOps PR merging via cherry-picking | 1.2.0 |
-| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.12.0 |
+| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.12.1 |
 | [engramdb@0.11](https://github.com/egeapak/engramdb) | Formula | EngramDB 0.11, to upgrade from 0.10 or older | 0.11.0 |
 | [clove](https://github.com/egeapak/clove) | Formula | Fast, git-native, dependency-aware work-item tracker | 0.2.0 |
 | [clove-sync-github](https://github.com/egeapak/clove) | Formula | Two-way GitHub Issues sync for clove | 0.2.0 |
