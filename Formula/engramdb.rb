@@ -7,23 +7,23 @@ class Engramdb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.11.0/engramdb-aarch64-apple-darwin.tar.gz"
-      sha256 "9392c9e8f451821045fee1515c874dc3ccb676ce2dff471f83cd3c3cb39d051c"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-aarch64-apple-darwin.tar.gz"
+      sha256 "3f842cc611f803568a3a157a53f52d027c28e11c1a1eb935a5498bed3fa6b9fb"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.11.0/engramdb-x86_64-apple-darwin.tar.gz"
-      sha256 "2d2f11be8d2d0998375b1310c7a1de1a9e37b2edbc95ad8c00e136612303676e"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-x86_64-apple-darwin.tar.gz"
+      sha256 "cb308fb8a99e1aecfa457b824a678d6981133e1b247d3b61d3b6b95cbea57e6a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.11.0/engramdb-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "976e5a5f301d781f58dc7b9ebe0be471a5a2de6af36d93dd6a4af92785840508"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "506998391e0231190d84373ab375592032eb1aa1359bc7aa79573a588d56e715"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.11.0/engramdb-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f95a8a1fa36623633718d6e35a290f3e5aa0e92eb78ffae24c7cd8bc615ace53"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "62b649b92cdd15f2cfb2c069316bef98a2290401c7c163306d27da6e756767ad"
     end
   end
 
@@ -38,6 +38,11 @@ class Engramdb < Formula
       Set up Claude Code:      engramdb setup --global
       Start in a project:      engramdb init
       Check the installation:  engramdb doctor
+
+      Coming from 0.10 or older? Open every project once with 0.11 first:
+        brew install egeapak/tap/engramdb@0.11
+        cd <project> && $(brew --prefix engramdb@0.11)/bin/engramdb doctor
+        $(brew --prefix engramdb@0.11)/bin/engramdb doctor --global
     EOS
   end
 
