@@ -5,8 +5,6 @@ class EngramTrain < Formula
   homepage "https://github.com/egeapak/engramdb"
   license "MIT"
 
-  depends_on "engramdb"
-
   on_macos do
     on_arm do
       url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-aarch64-apple-darwin.tar.gz"
@@ -37,7 +35,8 @@ class EngramTrain < Formula
 
   def caveats
     <<~EOS
-      Run it as `engramdb train`, for example:  engramdb train status
+      With engramdb installed, run it as `engramdb train`, for example:
+        engramdb train status
 
       Training needs a base model in the .engw format. No release ships one yet:
       make it from a checkout of the repository with `cargo xtask engw`.
@@ -46,8 +45,6 @@ class EngramTrain < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/engram-train --version")
-    # Pin the lookup to this formula, so that a copy on PATH cannot pass the test.
-    ENV["ENGRAM_TRAIN_BIN"] = bin/"engram-train"
     topics = %w[database deployment authentication logging caching testing]
     topics.each_with_index do |topic, i|
       (testpath/"src/#{topic}.md").write <<~EOS
@@ -68,9 +65,8 @@ class EngramTrain < Formula
         This note explains the choices that the team made about #{topic}.
       EOS
     end
-    engramdb = formula_opt_bin("engramdb")/"engramdb"
-    system engramdb, "train", "status"
-    system engramdb, "train", "prepare", "--source", testpath/"src", "--out", testpath/"data"
+    system bin/"engram-train", "status"
+    system bin/"engram-train", "prepare", "--source", testpath/"src", "--out", testpath/"data"
     assert_path_exists testpath/"data/train.jsonl"
   end
 end
