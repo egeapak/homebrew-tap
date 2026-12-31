@@ -13,9 +13,9 @@ brew tap egeapak/tap
 | Name | Type | Description | Version |
 |------|------|-------------|---------|
 | [mergers](https://github.com/egeapak/mergers) | Formula | CLI/TUI tool for streamlining Azure DevOps PR merging via cherry-picking | 1.2.0 |
-| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.12.1 |
+| [engramdb](https://github.com/egeapak/engramdb) | Formula | Project-scoped persistent memory store for coding agents | 0.13.0 |
 | [engramdb@0.11](https://github.com/egeapak/engramdb) | Formula | EngramDB 0.11, to upgrade from 0.10 or older | 0.11.0 |
-| [engram-train](https://github.com/egeapak/engramdb) | Formula | Local LoRA fine-tuning for EngramDB (`engramdb train`) | 0.12.1 |
+| [engram-train](https://github.com/egeapak/engramdb) | Formula | Local LoRA fine-tuning for EngramDB (`engramdb train`) | 0.13.0 |
 | [clove](https://github.com/egeapak/clove) | Formula | Fast, git-native, dependency-aware work-item tracker | 0.2.0 |
 | [clove-sync-github](https://github.com/egeapak/clove) | Formula | Two-way GitHub Issues sync for clove | 0.2.0 |
 | [clove-import-tk](https://github.com/egeapak/clove) | Formula | Import tk tickets into clove | 0.2.0 |
@@ -43,7 +43,7 @@ EngramDB runs its models on its own engine and needs no ONNX Runtime. Coming
 from 0.9, `brew autoremove` removes `onnxruntime` if nothing else uses it. The
 models are downloaded on first use; `engramdb doctor` checks that they load.
 
-**Coming from 0.10 or older?** 0.12 cannot read the old index. Open every project
+**Coming from 0.10 or older?** 0.12 and newer cannot read the old index. Open every project
 once with 0.11 first, or its usage counts, stats and curated conversation
 summaries are not carried over:
 

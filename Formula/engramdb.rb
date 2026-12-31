@@ -7,23 +7,23 @@ class Engramdb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-aarch64-apple-darwin.tar.gz"
-      sha256 "3f842cc611f803568a3a157a53f52d027c28e11c1a1eb935a5498bed3fa6b9fb"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engramdb-aarch64-apple-darwin.tar.gz"
+      sha256 "d8150d2797661a2094b1c3f8c2b609816a2f092b1e2e01c09022f7c0b3dd7e2e"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-x86_64-apple-darwin.tar.gz"
-      sha256 "cb308fb8a99e1aecfa457b824a678d6981133e1b247d3b61d3b6b95cbea57e6a"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engramdb-x86_64-apple-darwin.tar.gz"
+      sha256 "6de64aa940cd3b69b755f5a4a8c3e4205079f5ac60e0d6da609ee0a048102f00"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "506998391e0231190d84373ab375592032eb1aa1359bc7aa79573a588d56e715"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engramdb-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3bba28ea537819233b459c6ba583bf2a9218219d31ab4e9375f84ddab0f1246b"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engramdb-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62b649b92cdd15f2cfb2c069316bef98a2290401c7c163306d27da6e756767ad"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engramdb-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c58386ea6225720a0b41906ded336149cabbee5174258ca71793bd54cc27ad32"
     end
   end
 
