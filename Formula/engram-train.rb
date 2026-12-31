@@ -7,23 +7,23 @@ class EngramTrain < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-aarch64-apple-darwin.tar.gz"
-      sha256 "a437d66d3c777adfcddc8d184ed0e4eacf59d936f89af81d878c9fa0256d11fb"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engram-train-aarch64-apple-darwin.tar.gz"
+      sha256 "9a15f1370d4eebecac1487413d5d95794bf7b0f58b162816577d4d3f3270d768"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-x86_64-apple-darwin.tar.gz"
-      sha256 "fd0d0114146ffaa64cc549ec1da0abb879bf3a73e8afe128f0ab3d24195be98a"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engram-train-x86_64-apple-darwin.tar.gz"
+      sha256 "858ecd5c0913626e555fc4716a8470807729c856aa107dee0e0ac5ace9422dd4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b548637fe2c7a4d559c14bc6a61ba3c1430ac49fbe4b1366b6e9b1d34def1e3"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engram-train-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "22f026f52a75891765ed8718e12c8cd52d026dd12385bc4b3c5964db8cc625d9"
     end
     on_intel do
-      url "https://github.com/egeapak/engramdb/releases/download/v0.12.1/engram-train-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a252770712fd095f3b744d07df3bb825c4860993fec63a61ecb5824460711f4c"
+      url "https://github.com/egeapak/engramdb/releases/download/v0.13.0/engram-train-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6d84215c83fe657358c6198d9008829d9fb1c78bcadd2e79864d967c090347bc"
     end
   end
 
